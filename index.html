@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rekisteröityminen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Rekisteröitymislomake</h1>
+
+<form onsubmit="return tarkista()">
+
+Käyttäjä ID: <input type="text" id="id"><br><br>
+Salasana: <input type="password" id="salasana"><br><br>
+Nimi: <input type="text" id="nimi"><br><br>
+Osoite: <input type="text" id="osoite"><br><br>
+
+Maa:
+<select id="maa">
+<option value="">Valitse maa</option>
+<option>Suomi</option>
+<option>Ruotsi</option>
+</select><br><br>
+
+Postinumero: <input type="text" id="posti"><br><br>
+Sähköposti: <input type="text" id="email"><br><br>
+
+Sukupuoli:
+<input type="radio" name="sukupuoli" value="mies"> Mies
+<input type="radio" name="sukupuoli" value="nainen"> Nainen
+<br><br>
+
+Kieli:
+<input type="checkbox" id="suomi"> Suomi
+<input type="checkbox" id="muu"> Muu kuin suomi
+<br><br>
+
+Lisätietoja:<br>
+<textarea id="lisatiedot"></textarea><br><br>
+
+<p id="virhe"></p>
+
+<button type="submit">Lähetä</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
